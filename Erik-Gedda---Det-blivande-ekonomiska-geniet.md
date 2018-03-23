@@ -1,0 +1,1 @@
+Erik Gedda är en av de lurigare medlemmarna i gruppen. Se Eriks Trello-profil för mer info. https://trello.com/erikgedda
